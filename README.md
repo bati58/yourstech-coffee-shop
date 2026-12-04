@@ -1,6 +1,6 @@
 # YoursTech Coffee Shop
 
-A premium specialty-coffee modern frontend for YoursTech Coffee Shop, built with React 19, Vite, Tailwind CSS, React Router and the Context API.
+A premium specialty-coffee for YoursTech Coffee Shop, built with React 19, Vite, Tailwind CSS, React Router and the Context API.
 
 ## Run
 ```bash

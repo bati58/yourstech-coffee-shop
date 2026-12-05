@@ -12,10 +12,13 @@ export const site = {
   announcement: "Freshly brewed, every cup — order online and pick up with ease.",
   openingHours: [], // e.g. [{ days: "Mon – Fri", hours: "7:00 – 19:00" }]
   contact: {
-    address: "Ethiopia, Addis Ababa",
-    phone: "+251 96 248 9700",
+    locations: [
+      { name: "United State", address: "2209 Trickling Creek Drive", phone: "+1 214 542 9077" },
+      { name: "Egypt", address: "Cairo", phone: "+201505724550" },
+      { name: "Ethiopia", address: "Addis Ababa", phone: "+251 96 248 9700" },
+    ],
     email: "Info@yourstech.academy",
-    website: "https://yourstech.net/",
+    website: "https://yourstech.academy",
   },
   social: {
     instagram: "",

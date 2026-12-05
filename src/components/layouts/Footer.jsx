@@ -15,7 +15,8 @@ const socialIcons = {
 function Footer() {
   const { contact, openingHours, social } = site;
   const socials = Object.entries(social).filter(([, url]) => url);
-  const hasContact = contact.address || contact.phone || contact.email || contact.website;
+  const hasLocations = contact.locations.some(({ address, phone }) => address || phone);
+  const hasContact = hasLocations || contact.email || contact.website;
 
   const linkCls = "text-cream/70 transition hover:text-accent-light";
 
@@ -64,10 +65,18 @@ function Footer() {
           <div className="md:col-span-4">
             <h4 className="font-sans text-xs font-semibold uppercase tracking-[0.2em] text-accent-light">Visit & contact</h4>
             <ul className="mt-5 space-y-3 text-sm text-cream/70">
-              {contact.address && <li className="flex gap-3"><FiMapPin className="mt-0.5 shrink-0" /> {contact.address}</li>}
-              {contact.phone && <li className="flex gap-3"><FiPhone className="mt-0.5 shrink-0" /> {contact.phone}</li>}
+              {contact.locations.map(({ name, address, phone }) => (
+                <li key={name} className="space-y-1">
+                  {address && <p className="flex gap-3"><FiMapPin className="mt-0.5 shrink-0" /> <span>{name}: {address}</span></p>}
+                  {phone && (
+                    <a href={`tel:${phone.replace(/\s/g, "")}`} className="flex gap-3 hover:text-accent-light">
+                      <FiPhone className="mt-0.5 shrink-0" /> {phone}
+                    </a>
+                  )}
+                </li>
+              ))}
               {contact.email && <li className="flex gap-3"><FiMail className="mt-0.5 shrink-0" /> {contact.email}</li>}
-              {contact.website && <li className="flex gap-3"><FiGlobe className="mt-0.5 shrink-0" /> <a href={contact.website} target="_blank" rel="noopener noreferrer" className="hover:text-accent-light">yourstech.net</a></li>}
+              {contact.website && <li className="flex gap-3"><FiGlobe className="mt-0.5 shrink-0" /> <a href={contact.website} target="_blank" rel="noopener noreferrer" className="hover:text-accent-light">yourstech.academy</a></li>}
               {!hasContact && <li>Contact details are coming soon. In the meantime, you can order directly from our menu.</li>}
             </ul>
             {openingHours.length > 0 && (

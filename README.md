@@ -29,7 +29,7 @@ to meet contrast requirements). Headings: Playfair Display; body: Inter.
 
 ## Things to fill in
 Open `src/config/site.js` to change `brandName`, set the `currency`, and customize the displayed business name, then add your real
-address, phone, email, opening hours and social links. The logo, page copy, metadata and order references use this
+locations (each with an address and phone), email, opening hours and social links. The logo, page copy, metadata and order references use this
 configuration automatically.
 Set `charges.taxRate` / `charges.serviceFee` to show those lines at checkout.
 

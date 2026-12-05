@@ -19,7 +19,7 @@ export const site = {
   },
   social: {
     instagram: "",
-    facebook: "https://www.facebook.com/YoursTechlso/",
+    facebook: "https://web.facebook.com/profile.php?id=61589429138556",
     telegram: "https://t.me/yourstechacademy",
     tiktok: "",
     x: "",

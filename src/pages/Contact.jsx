@@ -11,7 +11,7 @@ function Contact() {
     contact.phone && { icon: FiPhone, label: "Call us", value: contact.phone, href: `tel:${contact.phone.replace(/\s/g, "")}` },
     contact.email && { icon: FiMail, label: "Email us", value: contact.email, href: `mailto:${contact.email}` },
     contact.website && { icon: FiGlobe, label: "Website", value: "yourstech.net", href: contact.website, external: true },
-    social.facebook && { icon: FiFacebook, label: "Facebook", value: "YoursTech on Facebook", href: social.facebook, external: true },
+    social.facebook && { icon: FiFacebook, label: "Facebook", value: "YoursTech Academy LLC on Facebook", href: social.facebook, external: true },
     social.telegram && { icon: FaTelegramPlane, label: "Telegram", value: "@yourstechacademy", href: social.telegram, external: true },
   ].filter(Boolean);
 

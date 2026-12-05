@@ -3,6 +3,7 @@ import { FiMapPin, FiPhone, FiMail, FiClock, FiGlobe, FiFacebook } from "react-i
 import { FaTelegramPlane } from "react-icons/fa";
 import PageHeader from "../components/ui/PageHeader";
 import { site } from "../config/site";
+import contactCafeBackground from "../assets/contact-cafe-bg.png";
 
 function Contact() {
   const { contact, openingHours, social } = site;
@@ -15,7 +16,7 @@ function Contact() {
 
   return (
     <>
-      <PageHeader eyebrow="Get in touch" title={`Contact ${site.fullName}`}>
+      <PageHeader backgroundImage={contactCafeBackground} eyebrow="Get in touch" title={`Contact ${site.fullName}`}>
         We'd love to hear from you.
       </PageHeader>
 

@@ -4,6 +4,7 @@ import products, { categories } from "../data/products";
 import ProductCard from "../components/ProductCard";
 import PageHeader from "../components/ui/PageHeader";
 import { site } from "../config/site";
+import menuCoffeeBackground from "../assets/menu-coffee-bg.png";
 
 const sorts = {
   featured: { label: "Featured", fn: () => 0 },
@@ -33,7 +34,7 @@ function Menu() {
 
   return (
     <>
-      <PageHeader eyebrow={`The ${site.name} menu`} title="Our coffee menu">
+      <PageHeader backgroundImage={menuCoffeeBackground} eyebrow={`The ${site.name} menu`} title="Our coffee menu">
         From a bold espresso shot to an indulgent iced white mocha — every drink is crafted to order.
       </PageHeader>
 

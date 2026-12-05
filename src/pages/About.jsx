@@ -3,12 +3,13 @@ import PageHeader from "../components/ui/PageHeader";
 import WhyChoose from "../components/home/WhyChoose";
 import Reveal from "../components/ui/Reveal";
 import beans from "../assets/blackcoffee.jpg";
+import aboutBaristaBackground from "../assets/about-barista-bg.png";
 import { site } from "../config/site";
 
 function About() {
   return (
     <>
-      <PageHeader eyebrow="Our story" title="Coffee, made with care">
+      <PageHeader backgroundImage={aboutBaristaBackground} eyebrow="Our story" title="Coffee, made with care">
         {site.fullName} is built on a simple belief: great coffee deserves great care — in the cup and in the service.
       </PageHeader>
 

@@ -52,6 +52,41 @@
   }
 }
 
+@keyframes testimonial-flow-left {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.testimonial-track-viewport {
+  overflow: hidden;
+}
+
+.testimonial-track {
+  display: flex;
+  width: max-content;
+  animation: testimonial-flow-left 36s linear infinite;
+}
+
+.testimonial-track-viewport:hover .testimonial-track {
+  animation-play-state: paused;
+}
+
+.testimonial-group {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: stretch;
+  gap: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+.testimonial-card {
+  flex: 0 0 min(84vw, 26rem);
+}
+
 /* Respect reduced-motion preferences */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
@@ -59,5 +94,9 @@
     animation-iteration-count: 1 !important;
     transition-duration: .01ms !important;
     scroll-behavior: auto !important;
+  }
+
+  .testimonial-track {
+    animation: none !important;
   }
 }
